@@ -3,14 +3,17 @@
 
 # Descripción del Modelo
 
-|Clase | Descripción|Atributos|
+## Clases
+
+|Clase | Descripción |Atributos|
 |----|-----|------|
 | Book| Representa un libro que vende la tienda de libros.| id Identificador único |
 | | | name: nombre completo del libro|
-| | | publishingDate: Fecha de publicaicón del libro|
+| | | publishingDate: Fecha de publicación del libro|
 | | | isbn: isbn del libro. es un valor único que identifica el libro y debe existir ene le sistema de ISBN |
 | | | image| url de la imagen del libro| 
 
+## Asociaciones
 
 | Asociación | Descripción | Cardinalidades|
 |----|----|-----|
