@@ -3,9 +3,15 @@
 
 # Descripción del Modelo
 
-|Clase | Descripción|Atributos/asociaciones|
+|Clase | Descripción|Atributos|
 |----|-----|------|
 | Book| Representa un libro que vende la tienda de libros.| id Identificador único |
 | | | name: nombre completo del libro|
-| | | publishgDate: Fecha de publicaicón del libro|
+| | | publishingDate: Fecha de publicaicón del libro|
 | | | isbn: isbn del libro. es un valor único que identifica el libro y debe existir ene le sistema de ISBN |
+| | | image| url de la imagen del libro| 
+
+
+| Asociación | Descripción | Cardinalidades|
+|----|----|-----|
+| Book- Review| Las revisiones de un libro. El libro es el dueño de la asociación. |Una revisión le pertenece a un único libro y un libro puede tener muchas revisiones. |
