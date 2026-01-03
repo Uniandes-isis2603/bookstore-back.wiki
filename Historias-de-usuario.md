@@ -2,7 +2,7 @@
 
 [Enunciado del ejemplo](Enunciado)
 
-## Historias de usuario:
+## Historias de usuario Bookly:
 
 | ID | Nombre | Resumen |
 | ------------- | ------------- | ------------- |
